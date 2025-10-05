@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gracias</title>
+  <style>
+    :root{
+      --bg: #fafafa;
+      --card: #ffffff;
+      --accent: #e63946; /* rojo del recuadro */
+      --text: #1f2937;
+      --muted: #6b7280;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      background: linear-gradient(180deg, var(--bg), #fff);
+      color:var(--text);
+    }
+
+    .wrap{
+      min-height:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+      box-sizing:border-box;
+    }
+
+    .card{
+      background:var(--card);
+      border-radius:16px;
+      padding:36px;
+      max-width:720px;
+      width:100%;
+      text-align:center;
+      box-shadow:0 8px 24px rgba(17,24,39,0.06);
+      border:1px solid rgba(0,0,0,0.03);
+    }
+
+    h1{
+      margin:0 0 20px 0;
+      font-size:1.8rem;
+      letter-spacing: -0.02em;
+    }
+
+    /* Recuadro rojo estilo botón */
+    .btn-red{
+      display:inline-block;
+      padding:14px 28px;
+      border-radius:10px;
+      background:var(--accent);
+      color:white;
+      text-decoration:none;
+      font-weight:600;
+      box-shadow: 0 6px 18px rgba(230,57,70,0.24);
+      transition:transform .14s ease, box-shadow .14s ease;
+      border: 2px solid rgba(0,0,0,0.05);
+      cursor:pointer;
+      user-select:none;
+      font-size:1.1rem;
+    }
+
+    .btn-red:hover{
+      transform:translateY(-3px);
+      box-shadow: 0 12px 30px rgba(230,57,70,0.28);
+    }
+
+    .btn-red:active{
+      transform:translateY(0);
+      box-shadow: 0 6px 18px rgba(230,57,70,0.20);
+    }
+
+    /* enfoque teclado accesible */
+    .btn-red:focus{
+      outline: 3px solid rgba(230,57,70,0.18);
+      outline-offset: 4px;
+    }
+
+    /* pequeño texto debajo */
+    .hint{
+      margin-top:18px;
+      font-size:0.88rem;
+      color:var(--muted);
+    }
+
+    @media (max-width:520px){
+      .card{ padding:24px; }
+      h1{ font-size:1.3rem; }
+      .btn-red{ padding:12px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="region" aria-label="Mensaje de agradecimiento">
+      <h1>Gracias por estos 4 meses a tu lado, Ricardo ❤️✨</h1>
+
+      <!-- Recuadro rojo -->
+      <div class="btn-red" role="button">Haz clic xd</div>
+
+      <div class="hint">Haz clic en el recuadro rojo para continuar.</div>
+    </div>
+  </div>
+</body>
+</html>
+
+
